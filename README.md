@@ -13,6 +13,14 @@ This project was developed collaboratively as part of an applied project at Telk
 - **Construction Progress:** Monitor construction progress and related documentation.
 - **Financial Reporting:** Present financial information to support project monitoring and decision-making.
 
+## Application Design
+
+![PROVESTA Screenshot 1](screenshots/Screenshot%202026-12-28%20220141.png)
+
+![PROVESTA Screenshot 2](screenshots/Screenshot%202026-12-28%20220206.png)
+
+![PROVESTA Screenshot 3](screenshots/Screenshot%202026-12-28%20220216.png)
+
 ## Technology Stack
 
 - **Backend:** PHP 8.2, Laravel 11
