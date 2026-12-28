@@ -15,7 +15,7 @@ This project was developed collaboratively as part of an applied project at Telk
 
 ## Application Design
 
-![PROVESTA Screenshot 1](screenshots/Screenshot%202026-12-28%20220141.png)
+![PROVESTA Screenshot 1](Screenshot2026-12-28220141.png)
 
 ![PROVESTA Screenshot 2](screenshots/Screenshot%202026-12-28%20220206.png)
 
